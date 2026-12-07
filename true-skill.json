@@ -3,11 +3,11 @@
     {
       "name": "lecithal_",
       "skill": [
-        44.34517171758241,
-        2.5460761094768123
+        44.501890655232316,
+        2.5762154934369605
       ],
-      "nbGames": 594,
-      "skillEvolution": 0.8006259837542231,
+      "nbGames": 595,
+      "skillEvolution": 0.06630078576945664,
       "rankEvolution": 0,
       "rank": 1,
       "rankBefore": 0
@@ -16,7 +16,7 @@
       "name": "PrinceYaku",
       "skill": [
         33.293163734068635,
-        1.81085035759802
+        1.8289588611740002
       ],
       "nbGames": 969,
       "rank": 3,
@@ -27,59 +27,59 @@
     {
       "name": "FlooFlan",
       "skill": [
-        31.840892656043522,
-        2.973062423746392
+        32.54430302426943,
+        2.8022074569019653
       ],
-      "nbGames": 206,
-      "skillEvolution": 2.990888172278808,
-      "rankEvolution": 2,
+      "nbGames": 207,
+      "skillEvolution": 1.2159752687591876,
+      "rankEvolution": 0,
       "rank": 2,
-      "rankBefore": 4
+      "rankBefore": 2
     },
     {
       "name": "pauloman182",
       "skill": [
-        26.46118029109326,
-        1.5184063796253298
+        26.599138494652333,
+        1.546379467705222
       ],
-      "rank": 6,
-      "nbGames": 1802,
-      "skillEvolution": -1.1662285070365002,
-      "rankEvolution": -1,
-      "rankBefore": 2
+      "rank": 3,
+      "nbGames": 1803,
+      "skillEvolution": 0.054038939319394075,
+      "rankEvolution": 0,
+      "rankBefore": 3
     },
     {
       "name": "brebitosore",
       "skill": [
         28.67853559599052,
-        2.7402100287893676
+        2.7676121290772615
       ],
       "nbGames": 82,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 1,
-      "rankBefore": 3
+      "rankBefore": 4
     },
     {
       "name": "RousseurAuMiel",
       "skill": [
-        23.55343882688741,
-        1.4787350118784017
+        22.957554928602555,
+        1.5148137280710245
       ],
-      "nbGames": 1839,
-      "skillEvolution": -0.1966298792303256,
+      "nbGames": 1840,
+      "skillEvolution": -0.7041200468627267,
       "rankEvolution": 0,
-      "rank": 4,
+      "rank": 5,
       "rankBefore": 5
     },
     {
       "name": "usamien",
       "skill": [
         22.522489577921426,
-        1.4052495402418903
+        1.4193020356443091
       ],
       "nbGames": 68,
-      "skillEvolution": 0.3296466315035609,
+      "skillEvolution": 0,
       "rankEvolution": 0,
       "rank": 3,
       "rankBefore": 6
@@ -88,7 +88,7 @@
       "name": "Zazima",
       "skill": [
         23.35278845755501,
-        1.899587114148963
+        1.9185829852904528
       ],
       "nbGames": 479,
       "skillEvolution": 0,
@@ -99,12 +99,12 @@
     {
       "name": "airmus23",
       "skill": [
-        20.771334613200153,
-        1.608180436826759
+        21.03612602840071,
+        1.620682279999588
       ],
-      "nbGames": 763,
-      "rank": 5,
-      "skillEvolution": 0.7134828454582909,
+      "nbGames": 764,
+      "rank": 4,
+      "skillEvolution": 0.22728588568207186,
       "rankEvolution": 0,
       "rankBefore": 8
     },
@@ -112,7 +112,7 @@
       "name": "kokommo87",
       "skill": [
         24.636123469453608,
-        4.263119873080951
+        4.305751071811761
       ],
       "nbGames": 251,
       "skillEvolution": 0,
@@ -124,7 +124,7 @@
       "name": "MrBru7os",
       "skill": [
         23.179033937550532,
-        4.516859834129702
+        4.562028432470999
       ],
       "nbGames": 23,
       "skillEvolution": 0,
@@ -136,7 +136,7 @@
       "name": "BlindTestMaster",
       "skill": [
         15.016851788009644,
-        2.305868914316333
+        2.3289276034594963
       ],
       "nbGames": 47,
       "skillEvolution": 0,
@@ -148,7 +148,7 @@
       "name": "Zeptana",
       "skill": [
         27.454736680298513,
-        7.05680757706228
+        7.127375652832903
       ],
       "nbGames": 5,
       "skillEvolution": 0,
@@ -157,34 +157,34 @@
       "rankBefore": 12
     },
     {
-      "name": "orac_18",
-      "skill": [
-        19.347846528998193,
-        4.873139447162552
-      ],
-      "nbGames": 3,
-      "skillEvolution": 0,
-      "rankEvolution": 0,
-      "rank": 5,
-      "rankBefore": 13
-    },
-    {
       "name": "dadddddddoooo",
       "skill": [
         16.294691089851568,
-        3.859006189118194
+        3.897596251009376
       ],
       "nbGames": 6,
       "skillEvolution": 0,
-      "rankEvolution": 0,
+      "rankEvolution": 1,
       "rank": 7,
       "rankBefore": 14
+    },
+    {
+      "name": "orac_18",
+      "skill": [
+        19.347846528998193,
+        4.921870841634178
+      ],
+      "nbGames": 3,
+      "skillEvolution": 0,
+      "rankEvolution": -1,
+      "rank": 5,
+      "rankBefore": 13
     },
     {
       "name": "goncalves_b",
       "skill": [
         13.14870600003311,
-        2.9062433071106963
+        2.9353057401818035
       ],
       "nbGames": 7,
       "skillEvolution": 0,
@@ -196,7 +196,7 @@
       "name": "CapKenZ",
       "skill": [
         22.23729357592699,
-        6.486152095099796
+        6.551013616050795
       ],
       "nbGames": 5,
       "skillEvolution": 0,
@@ -208,7 +208,7 @@
       "name": "Moonbeam_twitch",
       "skill": [
         12.263808289799343,
-        3.3908606435985207
+        3.424769250034506
       ],
       "nbGames": 92,
       "skillEvolution": 0,
@@ -220,7 +220,7 @@
       "name": "djluigi_and_co",
       "skill": [
         24.144805400312027,
-        7.579516986476217
+        7.65531215634098
       ],
       "nbGames": 4,
       "skillEvolution": 0,
@@ -232,983 +232,983 @@
       "name": "rom1ze",
       "skill": [
         15.467163269170996,
-        4.983480988887485
+        5.03331579877636
       ],
       "nbGames": 1,
-      "skillEvolution": 0.5167203025085421,
-      "rankEvolution": 155,
+      "skillEvolution": 0,
+      "rankEvolution": 0,
       "rank": 7,
-      "rankBefore": 174
+      "rankBefore": 19
     },
     {
       "name": "smyrii",
       "skill": [
         17.600532683051686,
-        6.550007651130362
+        6.615507727641666
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 3,
-      "rankBefore": 19
+      "rankBefore": 20
     },
     {
       "name": "caroliinec3",
       "skill": [
         14.614853785475331,
-        6.5720279502200825
+        6.637748229722283
       ],
       "nbGames": 6,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 6,
-      "rankBefore": 20
+      "rankBefore": 21
     },
     {
       "name": "ElvyLocky",
       "skill": [
         12.202318045171042,
-        6.7718866510043005
+        6.839605517514344
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
-      "rankBefore": 21,
+      "rankEvolution": 0,
+      "rankBefore": 22,
       "rank": 7
     },
     {
       "name": "KC_Zorkar",
       "skill": [
         23.036713675433496,
-        11.807867491100264
+        11.925946166011267
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 22
+      "rankBefore": 23
     },
     {
       "name": "pix64000",
       "skill": [
         13.505525509495863,
-        11.384712650144666
+        11.498559776646113
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 8,
-      "rankBefore": 23
+      "rankBefore": 24
     },
     {
       "name": "alfredpoivrot",
       "skill": [
         20.36371410206076,
-        14.164936562079943
+        14.306585927700743
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 7,
-      "rankBefore": 24
+      "rankBefore": 25
     },
     {
       "name": "laurapas23",
       "skill": [
         20.06973190439713,
-        14.476880474666974
+        14.621649279413644
       ],
       "nbGames": 5,
       "skillEvolution": 0,
-      "rankEvolution": -1,
-      "rankBefore": 25,
+      "rankEvolution": 0,
+      "rankBefore": 26,
       "rank": 4
     },
     {
       "name": "grannybravoo",
       "skill": [
         19.66019807608213,
-        15.024567180935545
+        15.1748128527449
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 7,
-      "rankBefore": 26
+      "rankBefore": 27
     },
     {
       "name": "just_un_mec_chill",
       "skill": [
         13.70816047955187,
-        13.358292929271936
+        13.491875858564656
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 8,
-      "rankBefore": 27
+      "rankBefore": 28
     },
     {
       "name": "louis_81713",
       "skill": [
         17.27134858499283,
-        14.688200836625956
+        14.835082844992217
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 8,
-      "rankBefore": 28
+      "rankBefore": 29
     },
     {
       "name": "JulieTartempion",
       "skill": [
         16.953133736639103,
-        15.119395140751827
+        15.270589092159346
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 8,
-      "rankBefore": 29
+      "rankBefore": 30
     },
     {
       "name": "lenemduportsalutchti",
       "skill": [
         21.131839374950903,
-        17.059417423157296
+        17.23001159738887
       ],
       "nbGames": 44,
       "skillEvolution": 0,
       "rank": 6,
-      "rankEvolution": -1,
-      "rankBefore": 30
+      "rankEvolution": 0,
+      "rankBefore": 31
     },
     {
       "name": "martidak",
       "skill": [
         2.235080249502796,
-        11.986779460580776
+        12.106647255186584
       ],
       "nbGames": 2,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 6,
-      "rankBefore": 31
+      "rankBefore": 32
     },
     {
       "name": "pandaman_88",
       "skill": [
         21.371216269064682,
-        21.00796932459598
+        21.21804901784194
       ],
       "nbGames": 3,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 5,
-      "rankBefore": 32
+      "rankBefore": 33
     },
     {
       "name": "nonodudu38",
       "skill": [
         13.61250458996612,
-        20.18574425486604
+        20.387601697414702
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 8,
-      "rankBefore": 33
+      "rankBefore": 34
     },
     {
       "name": "ChicaneuseToulousaine",
       "skill": [
         12.852220981183018,
-        21.96687476358031
+        22.186543511216115
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 7,
-      "rankBefore": 34
+      "rankBefore": 35
     },
     {
       "name": "Star_Platinum77",
       "skill": [
         21.349610135175432,
-        25.124735519071834
+        25.37598287426255
       ],
       "nbGames": 72,
       "skillEvolution": 0,
       "rank": 5,
-      "rankEvolution": -1,
-      "rankBefore": 35
+      "rankEvolution": 0,
+      "rankBefore": 36
     },
     {
       "name": "02OX",
       "skill": [
         17.36742210566077,
-        27.28049034618322
+        27.553295249645053
       ],
       "nbGames": 8,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 6,
-      "rankBefore": 36
+      "rankBefore": 37
     },
     {
       "name": "roumymy",
       "skill": [
         26.10327200037206,
-        36.43077283146054
+        36.795080559775144
       ],
       "nbGames": 2,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 37
+      "rankBefore": 38
     },
     {
       "name": "Numb25",
       "skill": [
         24.072840687967854,
-        37.19746952225398
+        37.56944421747652
       ],
       "nbGames": 79,
       "skillEvolution": 0,
-      "rankEvolution": -1,
-      "rankBefore": 38,
+      "rankEvolution": 0,
+      "rankBefore": 39,
       "rank": 6
     },
     {
       "name": "thecoconuteffect",
       "skill": [
         32.25451213645706,
-        50.01390860598514
+        50.51404769204499
       ],
       "nbGames": 2,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 39
+      "rankBefore": 40
     },
     {
       "name": "cereales_killer_73",
       "skill": [
         18.262951879858594,
-        50.074031935270526
+        50.574772254623234
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 6,
-      "rankBefore": 40
+      "rankBefore": 41
     },
     {
       "name": "solariaax",
       "skill": [
         19.403065492367226,
-        51.55612244849746
+        52.07168367298244
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 5,
-      "rankBefore": 41
+      "rankBefore": 42
     },
     {
       "name": "raphou_guilbert",
       "skill": [
         14.771153113635902,
-        56.13600303944663
+        56.697363069841096
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 5,
-      "rankBefore": 42
+      "rankBefore": 43
     },
     {
       "name": "celia_gameuzz",
       "skill": [
         13.581465503757382,
-        57.78194062656556
+        58.35976003283121
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 7,
-      "rankBefore": 43
+      "rankBefore": 44
     },
     {
       "name": "j3richo_jsn_letbt",
       "skill": [
         16.99544026053184,
-        59.86839182023072
+        60.467075738433024
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 7,
-      "rankBefore": 44
+      "rankBefore": 45
     },
     {
       "name": "Zazima_Bot",
       "skill": [
         28.90034019283216,
-        65.61137900772792
+        66.2674927978052
       ],
       "nbGames": 6,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 45
+      "rankBefore": 46
     },
     {
       "name": "crazzy_raccoon_goat",
       "skill": [
         13.89859715940686,
-        63.19220199009793
+        63.824124009998904
       ],
       "nbGames": 2,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 6,
-      "rankBefore": 46
+      "rankBefore": 47
     },
     {
       "name": "padmee_skz",
       "skill": [
         5.223442117010477,
-        64.05935354236976
+        64.69994707779347
       ],
       "nbGames": 51,
       "skillEvolution": 0,
-      "rankEvolution": -1,
-      "rankBefore": 47,
+      "rankEvolution": 0,
+      "rankBefore": 48,
       "rank": 6
     },
     {
       "name": "garbitosore",
       "skill": [
         23.242178130127847,
-        80.60953090640906
+        81.41562621547315
       ],
       "nbGames": 19,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 1,
-      "rankBefore": 48
+      "rankBefore": 49
     },
     {
       "name": "totoceros",
       "skill": [
         17.19309900952078,
-        102.96428423724463
+        103.99392707961708
       ],
       "nbGames": 2,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 7,
-      "rankBefore": 49
+      "rankBefore": 50
     },
     {
       "name": "peruelguerrero42",
       "skill": [
         -3.483503414515949,
-        109.07045602136397
+        110.1611605815776
       ],
       "nbGames": 8,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 5,
-      "rankBefore": 50
+      "rankBefore": 51
     },
     {
       "name": "flanbytosore",
       "skill": [
         25.29076924641253,
-        155.36120368124168
+        156.9148157180541
       ],
       "nbGames": 62,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 2,
-      "rankBefore": 51
+      "rankBefore": 52
     },
     {
       "name": "confused_ghost_",
       "skill": [
         18.28934571773811,
-        155.6856584951595
+        157.24251508011108
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 5,
-      "rankBefore": 52
+      "rankBefore": 53
     },
     {
       "name": "ni3tte_",
       "skill": [
         22.074388383381965,
-        170.5385836100135
+        172.24396944611362
       ],
       "nbGames": 3,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 7,
-      "rankBefore": 53
+      "rankBefore": 54
     },
     {
       "name": "Tecknomix",
       "skill": [
         14.50329962798049,
-        174.17316304961886
+        175.91489468011505
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 7,
-      "rankBefore": 54
+      "rankBefore": 55
     },
     {
       "name": "patojyme",
       "skill": [
         16.764276782412967,
-        183.91932794563942
+        185.75852122509582
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 7,
-      "rankBefore": 55
+      "rankBefore": 56
     },
     {
       "name": "hemooxx_twitch",
       "skill": [
         24.361992549507395,
-        189.98094322256262
+        191.88075265478824
       ],
       "nbGames": 9,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 7,
-      "rankBefore": 56
+      "rankBefore": 57
     },
     {
       "name": "graillemonyep2",
       "skill": [
         17.41088889235184,
-        191.8017539939248
+        193.71977153386405
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 6,
-      "rankBefore": 57
+      "rankBefore": 58
     },
     {
       "name": "svz_sollar59",
       "skill": [
         16.68388897182797,
-        214.9969896740592
+        217.1469595707998
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 6,
-      "rankBefore": 58
+      "rankBefore": 59
     },
     {
       "name": "WynyardTV",
       "skill": [
         19.906057991726644,
-        257.2775557376796
+        259.85033129505644
       ],
       "nbGames": 2,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 6,
-      "rankBefore": 59
+      "rankBefore": 60
     },
     {
       "name": "ovuvuevuevueenyetuenw",
       "skill": [
         20.943596464731517,
-        281.493320794197
+        284.308254002139
       ],
       "nbGames": 4,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 5,
-      "rankBefore": 60
+      "rankBefore": 61
     },
     {
       "name": "lucaslhx15",
       "skill": [
         12.298945211335845,
-        294.0347449621422
+        296.9750924117636
       ],
       "nbGames": 3,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 7,
-      "rankBefore": 61
+      "rankBefore": 62
     },
     {
       "name": "la_p0lymorph_0bsura",
       "skill": [
         19.804666203986397,
-        297.75418476082746
+        300.73172660843574
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
-      "rankBefore": 62,
+      "rankEvolution": 0,
+      "rankBefore": 63,
       "rank": 7
     },
     {
       "name": "renaud_be",
       "skill": [
         18.14505643678653,
-        322.82331641744383
+        326.0515495816183
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 8,
-      "rankBefore": 63
+      "rankBefore": 64
     },
     {
       "name": "coyotosore",
       "skill": [
         26.33468899226764,
-        356.3266903403081
+        359.8899572437112
       ],
       "nbGames": 89,
       "skillEvolution": 0,
-      "rankEvolution": -1,
-      "rankBefore": 64,
+      "rankEvolution": 0,
+      "rankBefore": 65,
       "rank": 4
     },
     {
       "name": "timmycolin",
       "skill": [
         13.493993464627703,
-        375.30171839693804
+        379.05473558090745
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 9,
-      "rankBefore": 65
+      "rankBefore": 66
     },
     {
       "name": "romain1818",
       "skill": [
         16.152768636523426,
-        417.5189669323073
+        421.69415660163037
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 7,
-      "rankBefore": 66
+      "rankBefore": 67
     },
     {
       "name": "huggyg",
       "skill": [
         32.05400273550997,
-        457.24352162781065
+        461.81595684408876
       ],
       "nbGames": 20,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 3,
-      "rankBefore": 67
+      "rankBefore": 68
     },
     {
       "name": "QuYkKiLlL",
       "skill": [
         25.506797284536088,
-        502.1940800825687
+        507.2160208833944
       ],
       "nbGames": 7,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 68
+      "rankBefore": 69
     },
     {
       "name": "kokomo87",
       "skill": [
         24.75825372582413,
-        526.9742171646207
+        532.2439593362668
       ],
       "nbGames": 45,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 69
+      "rankBefore": 70
     },
     {
       "name": "ASTartempion",
       "skill": [
         -8.349344876125196,
-        544.1618523356103
+        549.6034708589664
       ],
       "nbGames": 15,
       "skillEvolution": 0,
-      "rankEvolution": -1,
-      "rankBefore": 70,
+      "rankEvolution": 0,
+      "rankBefore": 71,
       "rank": 7
     },
     {
       "name": "greglebelge86",
       "skill": [
         28.709991564358308,
-        561.384503383272
+        566.9983484171047
       ],
       "nbGames": 56,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 71
+      "rankBefore": 72
     },
     {
       "name": "salmanosor",
       "skill": [
         23.893978212365166,
-        567.0069815467839
+        572.6770513622517
       ],
       "nbGames": 31,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 5,
-      "rankBefore": 72
+      "rankBefore": 73
     },
     {
       "name": "oggy_crepe",
       "skill": [
         22.451330104669484,
-        585.3925244257819
+        591.2464496700397
       ],
       "nbGames": 21,
       "skillEvolution": 0,
       "rank": 1,
-      "rankEvolution": -1,
-      "rankBefore": 73
+      "rankEvolution": 0,
+      "rankBefore": 74
     },
     {
       "name": "greg_le_belge_86",
       "skill": [
         23.372665286467615,
-        593.3368339556196
+        599.2702022951757
       ],
       "nbGames": 25,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 5,
-      "rankBefore": 74
+      "rankBefore": 75
     },
     {
       "name": "FLORA26",
       "skill": [
         25.022867755389242,
-        598.3089751055884
+        604.2920648566443
       ],
       "nbGames": 30,
       "rank": 2,
       "skillEvolution": 0,
-      "rankEvolution": -1,
-      "rankBefore": 75
+      "rankEvolution": 0,
+      "rankBefore": 76
     },
     {
       "name": "DeChatelet",
       "skill": [
         24.467796582924873,
-        613.0340802569269
+        619.1644210594962
       ],
       "nbGames": 20,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 3,
-      "rankBefore": 76
+      "rankBefore": 77
     },
     {
       "name": "tax0une",
       "skill": [
         38.558993377669296,
-        625.2555109152033
+        631.5080660243553
       ],
       "nbGames": 98,
       "rank": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
-      "rankBefore": 77
+      "rankEvolution": 0,
+      "rankBefore": 78
     },
     {
       "name": "dj__adonis",
       "skill": [
         22.079332580771986,
-        622.3591797413885
+        628.5827715388024
       ],
       "nbGames": 14,
       "rank": 5,
       "skillEvolution": 0,
-      "rankEvolution": -1,
-      "rankBefore": 78
+      "rankEvolution": 0,
+      "rankBefore": 79
     },
     {
       "name": "lordgryffondor",
       "skill": [
         19.935357231795347,
-        648.6967465232589
+        655.1837139884915
       ],
       "nbGames": 24,
       "skillEvolution": 0,
       "rank": 3,
-      "rankEvolution": -1,
-      "rankBefore": 79
+      "rankEvolution": 0,
+      "rankBefore": 80
     },
     {
       "name": "Atsuuhito",
       "skill": [
         20.859623659301782,
-        661.6917715676507
+        668.3086892833272
       ],
       "nbGames": 20,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 6,
-      "rankBefore": 80
+      "rankBefore": 81
     },
     {
       "name": "LegendzQLF",
       "skill": [
         16.841878388835834,
-        693.5750001039077
+        700.5107501049467
       ],
       "nbGames": 9,
       "skillEvolution": 0,
-      "rankEvolution": -1,
-      "rankBefore": 81,
+      "rankEvolution": 0,
+      "rankBefore": 82,
       "rank": 6
     },
     {
       "name": "OhTary",
       "skill": [
         20.99766823054674,
-        699.4421935414413
+        706.4366154768556
       ],
       "nbGames": 13,
       "rank": 5,
       "skillEvolution": 0,
-      "rankEvolution": -1,
-      "rankBefore": 82
+      "rankEvolution": 0,
+      "rankBefore": 83
     },
     {
       "name": "Gtis",
       "skill": [
         41.75704930876052,
-        709.716741641998
+        716.8139090584181
       ],
       "nbGames": 26,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 1,
-      "rankBefore": 83
+      "rankBefore": 84
     },
     {
       "name": "mbfcs2",
       "skill": [
         23.99737957586567,
-        705.4100732635869
+        712.4641739962228
       ],
       "nbGames": 10,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 84
+      "rankBefore": 85
     },
     {
       "name": "Rectoplasmie",
       "skill": [
         17.99076884191358,
-        757.645641902568
+        765.2220983215936
       ],
       "nbGames": 17,
       "rank": 5,
       "skillEvolution": 0,
-      "rankEvolution": -1,
-      "rankBefore": 85
+      "rankEvolution": 0,
+      "rankBefore": 86
     },
     {
       "name": "Emasculator",
       "skill": [
         16.25144132349421,
-        804.4693430701564
+        812.514036500858
       ],
       "nbGames": 16,
       "skillEvolution": 0,
       "rank": 6,
-      "rankEvolution": -1,
-      "rankBefore": 86
+      "rankEvolution": 0,
+      "rankBefore": 87
     },
     {
       "name": "OnkelTag",
       "skill": [
         -155.61491742492902,
-        748.5537046556254
+        756.0392417021817
       ],
       "nbGames": 2,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 6,
-      "rankBefore": 87
+      "rankBefore": 88
     },
     {
       "name": "vengaju",
       "skill": [
         18.240208148449618,
-        809.7189508703595
+        817.8161403790632
       ],
       "nbGames": 9,
       "skillEvolution": 0,
-      "rankEvolution": -1,
-      "rankBefore": 88,
+      "rankEvolution": 0,
+      "rankBefore": 89,
       "rank": 5
     },
     {
       "name": "AurelieLaBonasse",
       "skill": [
         21.787952349857292,
-        814.0713638205061
+        822.2120774587112
       ],
       "nbGames": 6,
       "skillEvolution": 0,
       "rank": 5,
-      "rankEvolution": -1,
-      "rankBefore": 89
+      "rankEvolution": 0,
+      "rankBefore": 90
     },
     {
       "name": "john_denon",
       "skill": [
         20.785871610122957,
-        816.333343478883
+        824.4966769136718
       ],
       "nbGames": 7,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 90
+      "rankBefore": 91
     },
     {
       "name": "papydovah",
       "skill": [
         24.826908951250022,
-        827.253102705735
+        835.5256337327924
       ],
       "nbGames": 6,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 3,
-      "rankBefore": 91
+      "rankBefore": 92
     },
     {
       "name": "pinkladie5300",
       "skill": [
         12.887111838736766,
-        867.1101205286706
+        875.7812217339573
       ],
       "nbGames": 14,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 92
+      "rankBefore": 93
     },
     {
       "name": "kartapusse",
       "skill": [
         26.038210004474813,
-        884.0534692960147
+        892.8940039889749
       ],
       "nbGames": 4,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 93
+      "rankBefore": 94
     },
     {
       "name": "gloriaetstephane",
       "skill": [
         30.45419697903679,
-        906.4687554878336
+        915.533443042712
       ],
       "nbGames": 4,
       "rank": 2,
       "skillEvolution": 0,
-      "rankEvolution": -1,
-      "rankBefore": 94
+      "rankEvolution": 0,
+      "rankBefore": 95
     },
     {
       "name": "caroleetalb",
       "skill": [
         25.672482366735437,
-        923.8886124592796
+        933.1274985838724
       ],
       "nbGames": 4,
       "rank": 3,
       "skillEvolution": 0,
-      "rankEvolution": -1,
-      "rankBefore": 95
+      "rankEvolution": 0,
+      "rankBefore": 96
     },
     {
       "name": "oo_freyja_oo",
       "skill": [
         17.44306381835631,
-        935.6388369351453
+        944.9952253044967
       ],
       "nbGames": 5,
       "skillEvolution": 0,
       "rank": 5,
-      "rankEvolution": -1,
-      "rankBefore": 96
+      "rankEvolution": 0,
+      "rankBefore": 97
     },
     {
       "name": "Nini30000",
       "skill": [
         25.868908067473885,
-        957.4607842895268
+        967.0353921324221
       ],
       "nbGames": 3,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 97
-    },
-    {
-      "name": "onanagro",
-      "skill": [
-        24.031085556991076,
-        993.1871941815557
-      ],
-      "nbGames": 3,
-      "skillEvolution": 0,
-      "rank": 5,
-      "rankEvolution": -1,
       "rankBefore": 98
     },
     {
       "name": "MvPimousse",
       "skill": [
         17.913592260188466,
-        991.1638285403923
+        1001.0754668257962
       ],
       "nbGames": 1,
       "rank": 5,
       "skillEvolution": 0,
+      "rankEvolution": 1,
+      "rankBefore": 100
+    },
+    {
+      "name": "onanagro",
+      "skill": [
+        24.031085556991076,
+        1003.1190661233712
+      ],
+      "nbGames": 3,
+      "skillEvolution": 0,
+      "rank": 5,
       "rankEvolution": -1,
       "rankBefore": 99
     },
@@ -1216,223 +1216,223 @@
       "name": "carli_vanille",
       "skill": [
         16.322880180534394,
-        1006.0613761824802
+        1016.121989944305
       ],
       "nbGames": 4,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 5,
-      "rankBefore": 100
+      "rankBefore": 101
     },
     {
       "name": "chlaure",
       "skill": [
         24.724639176148347,
-        1043.5415486353256
+        1053.976964121679
       ],
       "nbGames": 3,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 5,
-      "rankBefore": 101
+      "rankBefore": 102
     },
     {
       "name": "Daftpol_",
       "skill": [
         22.16638470253133,
-        1042.9981387597577
+        1053.4281201473552
       ],
       "nbGames": 3,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 6,
-      "rankBefore": 102
+      "rankBefore": 103
     },
     {
       "name": "MystaMoon",
       "skill": [
         19.170970175102607,
-        1063.6774388250403
+        1074.3142132132907
       ],
       "nbGames": 3,
       "skillEvolution": 0,
       "rank": 4,
-      "rankEvolution": -1,
-      "rankBefore": 103
+      "rankEvolution": 0,
+      "rankBefore": 104
     },
     {
       "name": "ccompan42",
       "skill": [
         16.476735749124764,
-        1068.739717448315
+        1079.4271146227982
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 6,
-      "rankBefore": 104
+      "rankBefore": 105
     },
     {
       "name": "clooping59",
       "skill": [
         15.540126543425188,
-        1071.8264348838109
+        1082.544699232649
       ],
       "nbGames": 6,
       "skillEvolution": 0,
       "rank": 4,
-      "rankEvolution": -1,
-      "rankBefore": 105
+      "rankEvolution": 0,
+      "rankBefore": 106
     },
     {
       "name": "heddyya",
       "skill": [
         20.11414781502491,
-        1094.3848790540787
+        1105.3287278446196
       ],
       "nbGames": 3,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 5,
-      "rankBefore": 106
+      "rankBefore": 107
     },
     {
       "name": "billized",
       "skill": [
         4.5999495423320145,
-        1094.7880905467769
+        1105.7359714522447
       ],
       "nbGames": 3,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 8,
-      "rankBefore": 107
+      "rankBefore": 108
     },
     {
       "name": "k1_free_fight",
       "skill": [
         25.962919352241556,
-        1106.4602831413492
+        1117.5248859727628
       ],
       "nbGames": 3,
       "skillEvolution": 0,
       "rank": 5,
-      "rankEvolution": -1,
-      "rankBefore": 108
+      "rankEvolution": 0,
+      "rankBefore": 109
     },
     {
       "name": "yoanngameur28",
       "skill": [
         12.641392288970977,
-        1104.966602610457
+        1116.0162686365616
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 7,
-      "rankBefore": 109
+      "rankBefore": 110
     },
     {
       "name": "loicdu72160",
       "skill": [
         23.064466644321246,
-        1114.9531078994098
+        1126.102638978404
       ],
       "nbGames": 3,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 110
+      "rankBefore": 111
     },
     {
       "name": "antoskins",
       "skill": [
         18.807194331988693,
-        1118.2379111387793
+        1129.420290250167
       ],
       "nbGames": 5,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 111
+      "rankBefore": 112
     },
     {
       "name": "ptipanda81",
       "skill": [
         14.881786623133959,
-        1136.6781237106368
+        1148.0449049477431
       ],
       "nbGames": 5,
       "skillEvolution": 0,
       "rank": 6,
-      "rankEvolution": -1,
-      "rankBefore": 112
+      "rankEvolution": 0,
+      "rankBefore": 113
     },
     {
       "name": "Alexcendres",
       "skill": [
         17.668565633816762,
-        1209.7514739135563
+        1221.8489886526918
       ],
       "nbGames": 3,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 113
+      "rankBefore": 114
     },
     {
       "name": "malfechaTV",
       "skill": [
         24.00516683854897,
-        1218.5049301297374
+        1230.6899794310348
       ],
       "nbGames": 2,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 3,
-      "rankBefore": 114
+      "rankBefore": 115
     },
     {
       "name": "Anonyme_du_temps",
       "skill": [
         11.919259507178383,
-        1272.7578705874007
+        1285.4854492932748
       ],
       "nbGames": 3,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 6,
-      "rankBefore": 115
+      "rankBefore": 116
     },
     {
       "name": "sir_ualav",
       "skill": [
         19.370698716294847,
-        1291.3417923440243
+        1304.2552102674645
       ],
       "nbGames": 2,
       "skillEvolution": 0,
-      "rankEvolution": -1,
-      "rankBefore": 116,
+      "rankEvolution": 0,
+      "rankBefore": 117,
       "rank": 4
     },
     {
       "name": "le_vrai_m0i",
       "skill": [
         16.11232779464268,
-        1304.203691121516
+        1317.245728032731
       ],
       "nbGames": 2,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 5,
-      "rankBefore": 117
+      "rankBefore": 118
     },
     {
       "name": "veganosor",
       "skill": [
         17.708947762790014,
-        1331.0513544012927
+        1344.3618679453057
       ],
       "nbGames": 2,
       "skillEvolution": 0,
@@ -1444,661 +1444,661 @@
       "name": "ExxxonValdez",
       "skill": [
         27.399984751258206,
-        1334.313866391843
+        1347.6570050557614
       ],
       "nbGames": 2,
       "skillEvolution": 0,
-      "rankEvolution": -2,
+      "rankEvolution": 0,
       "rank": 1,
-      "rankBefore": 118
+      "rankBefore": 120
     },
     {
       "name": "oopsxful",
       "skill": [
         26.76290305640053,
-        1371.2209582628634
+        1384.933167845492
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
-      "rankBefore": 120,
+      "rankEvolution": 0,
+      "rankBefore": 121,
       "rank": 4
     },
     {
       "name": "Le_Grand_Alt",
       "skill": [
         21.290653950739664,
-        1371.4658732030066
+        1385.1805319350367
       ],
       "nbGames": 2,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 5,
-      "rankBefore": 121
+      "rankBefore": 122
     },
     {
       "name": "pjsaffray",
       "skill": [
         12.9595588376703,
-        1415.2609924223275
+        1429.4136023465508
       ],
       "nbGames": 4,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 6,
-      "rankBefore": 122
+      "rankBefore": 123
     },
     {
       "name": "eciluu",
       "skill": [
         18.10745931797772,
-        1449.2281115984947
+        1463.7203927144797
       ],
       "nbGames": 3,
       "skillEvolution": 0,
       "rank": 3,
-      "rankEvolution": -1,
-      "rankBefore": 123
+      "rankEvolution": 0,
+      "rankBefore": 124
     },
     {
       "name": "Belltam",
       "skill": [
         18.129391808687874,
-        1475.0593242223229
+        1489.809917464546
       ],
       "nbGames": 2,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 124
+      "rankBefore": 125
     },
     {
       "name": "debby_and_the_olympians",
       "skill": [
         21.443149411502272,
-        1482.8151082065003
+        1497.6432592885653
       ],
       "nbGames": 1,
       "skillEvolution": 0,
       "rank": 4,
-      "rankEvolution": -1,
-      "rankBefore": 125
+      "rankEvolution": 0,
+      "rankBefore": 126
     },
     {
       "name": "goldom50",
       "skill": [
         26.89754170020369,
-        1487.7668703784814
+        1502.6445390822662
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 126
+      "rankBefore": 127
     },
     {
       "name": "maryka_ratatata",
       "skill": [
         19.723812877399617,
-        1524.5350188910954
+        1539.7803690800065
       ],
       "nbGames": 1,
       "skillEvolution": 0,
       "rank": 5,
-      "rankEvolution": -1,
-      "rankBefore": 127
+      "rankEvolution": 0,
+      "rankBefore": 128
     },
     {
       "name": "Aelystos",
       "skill": [
         32.2743574316883,
-        1535.6956114343684
+        1551.0525675487122
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 2,
-      "rankBefore": 128
+      "rankBefore": 129
     },
     {
       "name": "linkyu_",
       "skill": [
         14.465103847830552,
-        1533.8864458961032
+        1549.2253103550643
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 9,
-      "rankBefore": 129
+      "rankBefore": 130
     },
     {
       "name": "araj06",
       "skill": [
         16.44898402491457,
-        1555.5204213723716
+        1571.0756255860954
       ],
       "nbGames": 5,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 3,
-      "rankBefore": 130
+      "rankBefore": 131
     },
     {
       "name": "carotteflamboyante",
       "skill": [
         17.567000885414075,
-        1573.7655277884303
+        1589.5031830663147
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 5,
-      "rankBefore": 131
+      "rankBefore": 132
     },
     {
       "name": "Jambhon",
       "skill": [
         11.851896932997091,
-        1573.5894974523126
+        1589.3253924268356
       ],
       "nbGames": 2,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 7,
-      "rankBefore": 132
+      "rankBefore": 133
     },
     {
       "name": "Kumiko_kmk",
       "skill": [
         33.00306765565023,
-        1585.8543199386547
+        1601.7128631380413
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 2,
-      "rankBefore": 133
+      "rankBefore": 134
     },
     {
       "name": "loufoc266",
       "skill": [
         13.267681581243847,
-        1580.4464618423615
+        1596.2509264607852
       ],
       "nbGames": 3,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 7,
-      "rankBefore": 134
+      "rankBefore": 135
     },
     {
       "name": "lalalalaskd",
       "skill": [
         19.574256101715616,
-        1585.5710684753142
+        1601.4267791600673
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 6,
-      "rankBefore": 135
+      "rankBefore": 136
     },
     {
       "name": "azuryk",
       "skill": [
         15.659264776074302,
-        1588.0941877350692
+        1603.97512961242
       ],
       "nbGames": 3,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 136
+      "rankBefore": 137
     },
     {
       "name": "jo_sarda57",
       "skill": [
         15.084464572462679,
-        1589.7027854006915
+        1605.5998132546983
       ],
       "nbGames": 3,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 137
+      "rankBefore": 138
     },
     {
       "name": "DaaviidDaav",
       "skill": [
         29.514448428396317,
-        1598.9770293339118
+        1614.966799627251
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 2,
-      "rankBefore": 138
+      "rankBefore": 139
     },
     {
       "name": "beuuhfa",
       "skill": [
         16.440449935189925,
-        1602.1670004279438
+        1618.1886704322233
       ],
       "nbGames": 4,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 139
+      "rankBefore": 140
     },
     {
       "name": "ibrinator",
       "skill": [
         24.467748760113015,
-        1623.0375563278503
+        1639.267931891129
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 3,
-      "rankBefore": 140
+      "rankBefore": 141
     },
     {
       "name": "anh_vu__",
       "skill": [
         20.55838378252578,
-        1695.1476144767762
+        1712.099090621544
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 5,
-      "rankBefore": 141
+      "rankBefore": 142
     },
     {
       "name": "shallarion_jsn",
       "skill": [
         15.76820195529619,
-        1696.4692914089349
+        1713.433984323024
       ],
       "nbGames": 2,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 142
+      "rankBefore": 143
     },
     {
       "name": "chef_romin0u",
       "skill": [
         13.366383488925452,
-        1701.1578436632203
+        1718.1694220998525
       ],
       "nbGames": 2,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 6,
-      "rankBefore": 143
+      "rankBefore": 144
     },
     {
       "name": "yoyos191",
       "skill": [
         16.88399775025503,
-        1716.5562520996205
+        1733.7218146206167
       ],
       "nbGames": 2,
       "skillEvolution": 0,
       "rank": 5,
-      "rankEvolution": -1,
-      "rankBefore": 144
+      "rankEvolution": 0,
+      "rankBefore": 145
     },
     {
       "name": "Try_XD",
       "skill": [
         22.399838422434435,
-        1727.0282376269192
+        1744.2985200031885
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 145
+      "rankBefore": 146
     },
     {
       "name": "jokosquenelle",
       "skill": [
         17.23473397327415,
-        1743.630491568766
+        1761.0667964844538
       ],
       "nbGames": 2,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 5,
-      "rankBefore": 146
+      "rankBefore": 147
     },
     {
       "name": "AliNoobette",
       "skill": [
         14.637254389147976,
-        1780.6038305386962
+        1798.4098688440831
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 9,
-      "rankBefore": 147
+      "rankBefore": 148
     },
     {
       "name": "djmarty57",
       "skill": [
         12.099092213834446,
-        1804.9276903579384
+        1822.9769672615178
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 8,
-      "rankBefore": 148
+      "rankBefore": 149
     },
     {
       "name": "snow73_",
       "skill": [
         15.658722780680037,
-        1819.7549862826856
+        1837.9525361455126
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 7,
-      "rankBefore": 149
+      "rankBefore": 150
     },
     {
       "name": "anna_kondah",
       "skill": [
         15.397871493166416,
-        1833.2105906651204
+        1851.5426965717716
       ],
       "nbGames": 1,
       "skillEvolution": 0,
       "rank": 6,
-      "rankEvolution": -1,
-      "rankBefore": 150
+      "rankEvolution": 0,
+      "rankBefore": 151
     },
     {
       "name": "JINTO13",
       "skill": [
         16.420998877191387,
-        1854.7224188296075
+        1873.2696430179035
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 7,
-      "rankBefore": 151
+      "rankBefore": 152
     },
     {
       "name": "emmanuellegueslot",
       "skill": [
         16.47378670224009,
-        1868.4383662686996
+        1887.1227499313866
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 7,
-      "rankBefore": 152
+      "rankBefore": 153
     },
     {
       "name": "justaboxinacage",
       "skill": [
         18.906795395971493,
-        1870.2424069347371
+        1888.9448310040846
       ],
       "nbGames": 2,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 153
+      "rankBefore": 154
     },
     {
       "name": "dVelvet",
       "skill": [
         14.610711272346732,
-        1873.5814717035144
+        1892.3172864205494
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
-      "rankBefore": 154,
+      "rankEvolution": 0,
+      "rankBefore": 155,
       "rank": 7
     },
     {
       "name": "ilovethenevadada",
       "skill": [
         16.277761409159446,
-        1892.7899874370726
+        1911.7178873114433
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 5,
-      "rankBefore": 155
+      "rankBefore": 156
     },
     {
       "name": "gorskakeris",
       "skill": [
         17.028824017059343,
-        1932.990280102718
+        1952.3201829037453
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 5,
-      "rankBefore": 156
+      "rankBefore": 157
     },
     {
       "name": "nini30000",
       "skill": [
         18.261037682247036,
-        1953.8191490097101
+        1973.3573404998072
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 6,
-      "rankBefore": 157
+      "rankBefore": 158
     },
     {
       "name": "RideOnYourFish",
       "skill": [
         17.776951633642565,
-        1958.0753328132291
+        1977.6560861413614
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 5,
-      "rankBefore": 158
+      "rankBefore": 159
     },
     {
       "name": "m4ngo110",
       "skill": [
         17.79351532787152,
-        1960.898328506398
+        1980.507311791462
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 159
+      "rankBefore": 160
     },
     {
       "name": "danalacigale_fkpl",
       "skill": [
         17.917808035046534,
-        1963.3267885803036
+        1982.9600564661066
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 5,
-      "rankBefore": 160
+      "rankBefore": 161
     },
     {
       "name": "jo_srd57",
       "skill": [
         18.431427631358407,
-        1973.2698015499452
+        1993.0024995654446
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 5,
-      "rankBefore": 161
+      "rankBefore": 162
     },
     {
       "name": "S4tha",
       "skill": [
         18.857825328104617,
-        2013.3849706864355
+        2033.5188203932998
       ],
       "nbGames": 1,
       "skillEvolution": 0,
       "rank": 4,
-      "rankEvolution": -1,
-      "rankBefore": 162
+      "rankEvolution": 0,
+      "rankBefore": 163
     },
     {
       "name": "alisseas94",
       "skill": [
         19.111063714818364,
-        2015.148712700111
+        2035.300199827112
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 6,
-      "rankBefore": 163
+      "rankBefore": 164
     },
     {
       "name": "clxmso",
       "skill": [
         18.72439474786567,
-        2026.340647416336
+        2046.6040538904992
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 164
+      "rankBefore": 165
     },
     {
       "name": "paat_mix",
       "skill": [
         19.303739033463856,
-        2049.4643850182006
+        2069.9590288683826
       ],
       "nbGames": 1,
       "skillEvolution": 0,
       "rank": 4,
-      "rankEvolution": -1,
-      "rankBefore": 165
+      "rankEvolution": 0,
+      "rankBefore": 166
     },
     {
       "name": "jorismry",
       "skill": [
         19.286869087946403,
-        2052.8683496043577
+        2073.397033100401
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 166
+      "rankBefore": 167
     },
     {
       "name": "yas592",
       "skill": [
         19.934711451464647,
-        2089.925626972352
+        2110.8248832420754
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 167
+      "rankBefore": 168
     },
     {
       "name": "k_raine44",
       "skill": [
         20.10501942906355,
-        2100.2400438862246
+        2121.242444325087
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 168
+      "rankBefore": 169
     },
     {
       "name": "s3robanxx",
       "skill": [
         20.529051159058287,
-        2126.285758848808
+        2147.5486164372965
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 169
+      "rankBefore": 170
     },
     {
       "name": "baad_kaarma",
       "skill": [
         20.54130734541143,
-        2136.125771195808
+        2157.4870289077658
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 3,
-      "rankBefore": 170
+      "rankBefore": 171
     },
     {
       "name": "rivco_music",
       "skill": [
         20.899478288771064,
-        2157.930952760141
+        2179.510262287742
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
-      "rankBefore": 171,
+      "rankEvolution": 0,
+      "rankBefore": 172,
       "rank": 4
     },
     {
       "name": "Nathan_france",
       "skill": [
         21.579194492802717,
-        2205.367315317922
+        2227.4209884711013
       ],
       "nbGames": 1,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 4,
-      "rankBefore": 172
+      "rankBefore": 173
     },
     {
       "name": "Yanis_May",
       "skill": [
         3.925214570851834,
-        4141.899592174127
+        4183.318588095868
       ],
       "nbGames": 3,
       "skillEvolution": 0,
-      "rankEvolution": -1,
+      "rankEvolution": 0,
       "rank": 7,
-      "rankBefore": 173
+      "rankBefore": 174
     }
   ]
 }
